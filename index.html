@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Try Glasses App Online</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="placehol">
+          <h1>TRY GLASSES APP ONLINE</h1>
+      </div>
+
+      <div class="avatar-section">
+        <div class="avatar-container">
+          <img
+            id="model1"
+            src="glassesImage/model.jpg"
+            alt="Model 1"
+            class="model-img active"
+            onclick="chonModel(1)"
+          />
+          <img id="glasses1" class="glasses-overlay" src="" />
+        </div>
+
+        <div class="vs-text"></div>
+
+        <div class="avatar-container">
+          <img
+            id="model2"
+            src="glassesImage/model.jpg"
+            alt="Model 2"
+            class="model-img"
+            onclick="chonModel(2)"
+          />
+          <img id="glasses2" class="glasses-overlay" src="" />
+        </div>
+      </div>
+
+      <div class="glasses-selection">
+        <div class="glasses-grid">
+          <div class="glasses-item" onclick="thayDoiKinh('g1')">
+            <img src="./glassesImage/v1.png" alt="GUCCI G8850U" />
+          </div>
+          <div class="glasses-item" onclick="thayDoiKinh('g2')">
+            <img src="./glassesImage/v2.png" alt="GUCCI G8759H" />
+          </div>
+          <div class="glasses-item" onclick="thayDoiKinh('g3')">
+            <img src="./glassesImage/v3.png" alt="DIOR D6700HQ" />
+          </div>
+          <div class="glasses-item" onclick="thayDoiKinh('g4')">
+            <img src="./glassesImage/v4.png" alt="DIOR D6005U" />
+          </div>
+          <div class="glasses-item" onclick="thayDoiKinh('g5')">
+            <img src="./glassesImage/v5.png" alt="PRADA P8750" />
+          </div>
+          <div class="glasses-item" onclick="thayDoiKinh('g6')">
+            <img src="./glassesImage/v6.png" alt="PRADA P9700" />
+          </div>
+          <div class="glasses-item" onclick="thayDoiKinh('g7')">
+            <img src="./glassesImage/v7.png" alt="FENDI F8750" />
+          </div>
+          <div class="glasses-item" onclick="thayDoiKinh('g8')">
+            <img src="./glassesImage/v8.png" alt="FENDI F8500" />
+          </div>
+          <div class="glasses-item" onclick="thayDoiKinh('g9')">
+            <img src="./glassesImage/v9.png" alt="FENDI F4300" />
+          </div>
+        </div>
+      </div>
+
+      
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
